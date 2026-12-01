@@ -3,11 +3,11 @@ time: 2026/11/06
 
 **Tokenization 是切分，Encoding 是编号，Embedding 是把编号映射成向量。** 在文本输入处理中，可以这样理解：
 
-|步骤|作用|示例|
-|---|---|---|
-|**Tokenization**|把文本切成 tokens|`"I love cats"` → `["I", "love", "cats"]`|
-|**Encoding**|将 tokens 转成 token IDs|→ `[12, 58, 306]`|
-|**Embedding**|根据 ID 查找对应的 learned vector|→ 每个 token 对应一个向量|
+| 步骤               | 作用                         | 示例                                        |
+| ---------------- | -------------------------- | ----------------------------------------- |
+| **Tokenization** | 把文本切成 tokens               | `"I love cats"` → `["I", "love", "cats"]` |
+| **Encoding**     | 将 tokens 转成 token IDs      | → `[12, 58, 306]`                         |
+| **Embedding**    | 根据 ID 查找对应的 learned vector | → 每个 token 对应一个向量                         |
 
 注意 **Encoding 和 Embedding 不是一个意思**：ID 只是编号，embedding 才是模型学到的向量表示。
 
